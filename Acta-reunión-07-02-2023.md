@@ -11,11 +11,15 @@ Carlos Cesareo Martínez Fernández (UO271477)
 Manuel Palacios Sánchez (UO282422)
 
 ## Reparto de trabajos para la próxima semana
-* Descripción de Requisitos
+* Descripción de Requisitos (funcionales)
+* Descripción de Requisitos (no funcionales)
 * Objetivos de Calidad
 * Stakeholders
+* Realizar investigación sobre las tecnologías a utilizar
 
 ## Revisión de tareas anteriores o pendientes
-* Enlazar el reparto de tareas con los elementos correspondientes en GitHub
+* Se ha creado una pull request con la modificación del archivo README.me ([Pull Request #1](https://github.com/Arquisoft/lomap_es4a/pull/1))
 
 ## Decisiones tomadas durante la reunión
+* Creación del apartado Projects ([Kanban](https://github.com/orgs/Arquisoft/projects/29))
+* Generación e incorporación de la documentación a GitHub Pages
