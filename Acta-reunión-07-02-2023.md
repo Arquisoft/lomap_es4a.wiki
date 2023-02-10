@@ -11,11 +11,11 @@ Carlos Cesareo Martínez Fernández (UO271477)
 Manuel Palacios Sánchez (UO282422)
 
 ## Reparto de trabajos para la próxima semana
-* Descripción de Requisitos (funcionales)
-* Descripción de Requisitos (no funcionales)
-* Objetivos de Calidad
-* Stakeholders
-* Realizar investigación sobre las tecnologías a utilizar
+* Descripción de Requisitos (funcionales) [#2](https://github.com/Arquisoft/lomap_es4a/issues/2)
+* Descripción de Requisitos (no funcionales) [#3](https://github.com/Arquisoft/lomap_es4a/issues/3)
+* Objetivos de Calidad [#4](https://github.com/Arquisoft/lomap_es4a/issues/4)
+* Stakeholders [#5](https://github.com/Arquisoft/lomap_es4a/issues/5)
+* Realizar investigación sobre las tecnologías a utilizar [#6](https://github.com/Arquisoft/lomap_es4a/issues/6)
 
 ## Revisión de tareas anteriores o pendientes
 * Se ha creado una pull request con la modificación del archivo README.me ([Pull Request #1](https://github.com/Arquisoft/lomap_es4a/pull/1))
