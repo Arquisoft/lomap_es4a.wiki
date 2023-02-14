@@ -14,7 +14,7 @@ Reunión celebrada de forma presencial durante las clases de laboratorio el día
 * System Scope and Context [#10](https://github.com/Arquisoft/lomap_es4a/issues/10)
 * Solution Strategy [#11](https://github.com/Arquisoft/lomap_es4a/issues/11)
 * Quality Requirements [#12](https://github.com/Arquisoft/lomap_es4a/issues/12)
-* Risks and Technical Debts ([#13](https://github.com/Arquisoft/lomap_es4a/issues/13)
+* Risks and Technical Debts [#13](https://github.com/Arquisoft/lomap_es4a/issues/13)
 * Building Block View [#14](https://github.com/Arquisoft/lomap_es4a/issues/14)
 * Runtime View [#15](https://github.com/Arquisoft/lomap_es4a/issues/15)
 * Deployment View [#16](https://github.com/Arquisoft/lomap_es4a/issues/16)
