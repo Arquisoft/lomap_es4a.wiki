@@ -16,6 +16,10 @@ Reunión celebrada de forma presencial durante las clases de laboratorio el día
 * Quality Requirements ([#12](https://github.com/Arquisoft/lomap_es4a/issues/12))
 * Risks and Technical Debts ([#13](https://github.com/Arquisoft/lomap_es4a/issues/13))
 * Building Block View ([#14](https://github.com/Arquisoft/lomap_es4a/issues/14))
+* Runtime View ([#15](https://github.com/Arquisoft/lomap_es4a/issues/15))
+* Deployment View ([#16](https://github.com/Arquisoft/lomap_es4a/issues/16))
+* Cross-cutting Concepts ([#17](https://github.com/Arquisoft/lomap_es4a/issues/17))
+* Design Decisions ([#18](https://github.com/Arquisoft/lomap_es4a/issues/18))
 * Realizar investigación sobre las tecnologías a utilizar [#6](https://github.com/Arquisoft/lomap_es4a/issues/6)
 
 ## Revisión de tareas anteriores o pendientes 👀
