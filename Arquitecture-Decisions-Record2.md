@@ -1,1 +1,0 @@
-# Arquitecture Decisions Record
