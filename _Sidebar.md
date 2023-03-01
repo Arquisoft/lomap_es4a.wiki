@@ -9,3 +9,6 @@
 
 # Arquitecture Decisions Record
 * [Decisión arquitectónica 01 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Decisi%C3%B3n-arquitect%C3%B3nica-01-(SOLID))
+
+
+# Interfaces presentes en el sistema
