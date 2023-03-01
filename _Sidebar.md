@@ -1,3 +1,10 @@
 # Meetings
+* [Acta reunión 01 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-01-(31-01-2023))
+* [Acta reunión 02 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-02-(07-02-2023))
+* [Acta reunión 03 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-03-(14-02-2023))
+* [Acta reunión 04 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-04-(20-02-2023))
+* [Acta reunión 05 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-05-(21-02-2023))
+* [Acta reunión 06 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-06-(28-02-2023))
+
 
 # Arquitecture Decisions Record
