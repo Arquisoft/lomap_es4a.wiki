@@ -14,6 +14,8 @@
 * [Acta reunión 13 (28-03-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-13-(28-03-2023))
 * [Acta reunión 14 (08-04-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-14-(08-04-2023))
 * [Acta reunión 15 (11-04-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-15-(11-04-2023))
+* [Acta reunión 16 (18-04-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-16-(18-04-2023))
+* [Acta reunión 17 (21-04-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Acta-reuni%C3%B3n-17-(21-04-2023))
 
 
 # Arquitecture Decisions Record
