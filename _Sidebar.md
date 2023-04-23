@@ -22,6 +22,8 @@
 * [Decisión arquitectónica 01 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Decisi%C3%B3n-arquitect%C3%B3nica-01-(SOLID))
 * [Decisión arquitectónica 02 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Decisi%C3%B3n-arquitect%C3%B3nica-02-(Google-Maps-API))
 * [Decisión arquitectónica 03 (31-01-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Decisi%C3%B3n-arquitect%C3%B3nica-03-(TypeScript))
+* [Decisión arquitectónica 04 (20-03-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Decisi%C3%B3n-arquitect%C3%B3nica-04-(Uso-de-API-REST))
+* [Decisión arquitectónica 05 (21-04-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Decisi%C3%B3n-arquitect%C3%B3nica-05-(Eliminaci%C3%B3n-del-API-REST))
 
 # Demos
 * [Demo entrega 1 (14-03-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Demo-entrega-1)
