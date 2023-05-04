@@ -35,3 +35,6 @@
 * [Demo entrega final (04-05-2023)](https://github.com/Arquisoft/lomap_es4a/wiki/Demo-final-LoMap)
 # System interfaces
 * [Interfaces](https://github.com/Arquisoft/lomap_es4a/wiki/System-Interfaces)
+
+# Presentation
+* [Slides](https://github.com/Arquisoft/lomap_es4a/wiki/Presentation)
